@@ -1,0 +1,197 @@
+{
+    "characters":[
+        {
+            "image": "creater1.png",
+            "heading": "Guerreiro Tetra",
+            "tittle": "Gamer Influencer and Content Creator",
+            "content": "Winning is living the game intensely. Connection stability is what makes the difference in the end.",
+            
+              "social_link": [
+                {
+                    "icon": "facobook",
+                    "link" : "fa-brands fa-facebook"
+                },
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                },
+                {
+                    "icon": "you tube",
+                    "link" : "fa-brands fa-youtube"
+                }
+            ]
+        },
+        {
+            "image": "creater2.png",
+            "heading": "Machadinho",
+            "tittle": "Gamer Influencer and Content Creator",
+            "content":"Game is strategy and precision. And you can´t trust a bad connection. ExitLag is my ally.",
+
+              "social_link": [
+                {
+                    "icon": "facobook",
+                    "link" : "fa-brands fa-facebook"
+                },
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                },
+                {
+                    "icon": "you tube",
+                    "link" : "fa-brands fa-youtube"
+                }
+            ]
+
+        },
+      
+        {
+            "image": "creater3.png",
+            "heading": "Fallen",
+            "tittle": "The Counter Strike Legend",
+            "content":"In CS, I like to have control of everything! To win titles, you need to have performance even in your connection.",
+
+              "social_link": [
+               
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                },
+                {
+                    "icon": "you tube",
+                    "link" : "fa-brands fa-youtube"
+                }
+            ]
+        },
+        {
+            "image": "creater4.png",
+            "heading": "Bstrdd",
+            "tittle": "7x Valorant Champion",
+            "content":"To give you an idea, I was already using it in Chile! So I could enjoy without crashing with my friends from Brazil.",
+
+              "social_link": [
+             
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                }
+                
+            ]
+        },
+        {
+            "image": "creater5.png",
+            "heading": "Blackoutz",
+            "tittle": "Pro Fortnite Player",
+            "content":"Today I KNOW that every move I make in Fortnite is in real time. If I shoot, it hits! If I run, it doesn´t lag.",
+
+              "social_link": [
+                {
+                    "icon": "facobook",
+                    "link" : "fa-brands fa-facebook"
+                },
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                },
+                {
+                    "icon": "you tube",
+                    "link" : "fa-brands fa-youtube"
+                }
+            ]
+        },
+      
+        {
+            "image": "creater6.png",
+            "heading": "Stolen",
+            "tittle": "Warzone Pro Player and Streamer",
+            "content":"For dominate the game, every move needs to be fast. There is no room for lag, it has to be on time!",
+
+              "social_link": [
+                {
+                    "icon": "facobook",
+                    "link" : "fa-brands fa-facebook"
+                },
+                {
+                    "icon": "instagram",
+                    "link" : "fa-brands fa-instagram"
+                },
+                {
+                    "icon": "tik tok",
+                    "link" : "fa-brands fa-tiktok"
+                },
+                {
+                    "icon": "twitch",
+                    "link" : "fa-brands fa-twitch"
+                },
+                {
+                    "icon": "twitter",
+                    "link" : "fa-brands fa-x-twitter"
+                },
+                {
+                    "icon": "you tube",
+                    "link" : "fa-brands fa-youtube"
+                }
+            ]
+        }
+      
+    ]
+}

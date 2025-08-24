@@ -1,0 +1,24 @@
+{
+    "labeled": [
+        {
+            "image": "earth.svg",
+            "tittle": "Real-time Optimization",
+            "content": "ExitLag ensures better and faster connection routes to game servers, eliminating connection issues with a single button press."
+        },
+        {
+            "image": "split.svg",
+            "tittle": "Traffic Shaper",
+            "content": "ExitLag shapes and optimizes your traffic data to flow through the fastest routes available, ensuring efficient data transmission."
+        },
+        {
+            "image": "upper-split.svg",
+            "tittle": "Multi-Internet",
+            "content": "Utilize multiple connections for uninterrupted gameplay, automatically switching to a working connection in case of failure."
+        },
+        {
+            "image": "lighting-bolt.svg",
+            "tittle": "FPS Boost",
+            "content": "Enhance your gaming experience by optimizing your PC's operating system settings, increasing frames and maximizing performance."
+        }
+    ]
+}
